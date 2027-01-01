@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/stad.schema.json",
+  "id": "veenendaal",
+  "naam": "Veenendaal",
+  "regio": "Utrecht, NL",
+  "bron": "nl",
+  "versie": "1.0.0",
+  "engineMin": "2.8.0",
+  "rijdt": "rechts",
+  "taal": "nl",
+  "plek": [
+    52.026087,
+    5.546021
+  ],
+  "rd": [
+    165900,
+    448650
+  ],
+  "tegel": 250,
+  "venster": {
+    "x": -1500,
+    "z": -1500,
+    "w": 3000,
+    "h": 3000
+  },
+  "lagen": [
+    "borden",
+    "snelweg",
+    "drukte",
+    "kunst"
+  ],
+  "inhoud": [
+    "inhoud/plekken.json",
+    "inhoud/wijken.json",
+    "inhoud/spellen.json",
+    "inhoud/ov.json",
+    "inhoud/sfeer.json"
+  ]
+}

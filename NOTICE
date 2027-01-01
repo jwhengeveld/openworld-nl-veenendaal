@@ -1,0 +1,20 @@
+Openworld Engine
+Copyright (c) 2026 Jan Willem Hengeveld (https://jwh.app)
+
+The licence in the file LICENSE (MIT terms, non-commercial use only) covers our own code of the engine, the games and the tools in
+this repository. It does NOT cover:
+
+- map data, models, sounds and fonts from others: they keep the licence of
+  their source;
+- shop names and logos: trademarks of their owners, used only to make the city
+  recognisable, and removed on request;
+- game/engine/ov/cabine.js, cabinebouw.js, tramtafel.js, meters.js,
+  railklank.js and rijmodel.js: adapted from the ratikka project by Emilia
+  (https://github.com/emiliarepo/ratikka), used with the maker's consent; all
+  rights remain with her;
+- third-party libraries in game/vendor/: each under its own licence.
+
+See "Licence" and "Sources and credits" in README.md, and game/licenties.txt.
+
+A request, in addition to the conditions above: if you build something with
+this, please mention the Openworld Engine and link to its repository.

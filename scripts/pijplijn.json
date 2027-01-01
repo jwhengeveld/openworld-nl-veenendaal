@@ -1,0 +1,31 @@
+{
+  "erfVerhard": true,
+  "dakNaarFoto": true,
+  "hoogteVrij": true,
+  "soort": [
+    [789.7, -257.8, "stadhuis"],
+    [915.3, 152.2, "kantoor"],
+    [897.2, 122.4, "theater"],
+    [477.1, -178.6, "theater"],
+    [756.6, -428.3, "kantoor"],
+    [662.3, -931.8, "industrie"],
+    [212.7, -676.2, "kantoor"],
+    [-992.4, 222.1, "kantoor"],
+    [508.2, -14.0, "kerk"],
+    [436.4, -316.6, "kerk"],
+    [1015.9, 369.3, "kerk"],
+    [525.4, -624.7, "kerk"],
+    [572.1, -765.7, "kerk"],
+    [-389.3, -641.2, "kerk"],
+    [-423.1, -795.0, "kerk"],
+    [107.5, -1202.6, "kerk"],
+    [60.9, -1286.2, "kerk"],
+    [-942.5, 436.1, "kerk"],
+    [59.5, -526.1, "kantoor"],
+    [-1315.9, 166.0, "kantoor"],
+    [10.0, -1486.2, "kantoor"]
+  ],
+  "winkellijst": "veenendaal.txt",
+  "lijstStraal": 70,
+  "winkelWeg": "tandarts|huisarts|fysiotherap|apotheek|makelaar|notaris|accountant|verzeker|advocaat|uitvaart|slijter|tabak|vape|casino|gall"
+}

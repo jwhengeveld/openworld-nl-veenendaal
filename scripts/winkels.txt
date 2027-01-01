@@ -1,0 +1,329 @@
+# winkels en horeca, uit OpenStreetMap (ODbL), nog na te lopen: merk (of - ) | naam | soort | straat nummer | breedte van de pui
+-|Expert|elektro|'t gelderland 1|9
+-|Bike Totaal Van Wijk|fietsen|achterkerkstraat 14|8
+-|Slagerij Jamal|slager|achterkerkstraat 32|6
+-|Mario pizza & pasta|eten|achterkerkstraat 34|7
+-|Delish Thai|eten|bernard van kreelpoort 5|7
+-|Schoenmakerij Paul|schoenen|bernard van kreelpoort 7|7
+-|Imminkhuizen|bakker|boslaan 23|6
+-|Snackpoint Boslaan|eten|boslaan 85|7
+-|Espressobar De Fazant|koffie|brouwersgracht 1|6.5
+-|New Style Kledingreparatie|naai|brouwersgracht 28|5.5
+-|Tailor Point|naai|brouwersgracht 65|5.5
+-|T-MOH|kapper|brouwersgracht 67|5.5
+-|Sirat Restaurant|snack|brouwersgracht 69|6
+-|Argonex|elektro|brouwersgracht 79|6
+-|AMI Kappers|kapper|brouwersgracht 92|5.5
+action|||brouwersgracht 98|11
+-|Hoogvliet|super|brouwersgracht 100|12
+-|Piretti|kaas|brouwersgracht 125|5.5
+-|Konings optiek|optiek|brouwersgracht 150|6
+-|DreamLand|speelgoed|brouwersgracht 162|7
+-|Do's Restobar|eten|brouwersgracht 168|7
+-|Davelaar Sport|sport|brouwersgracht 209|8
+-|Minimoda|kleding|brouwersgracht 234|7
+-|Kvik|koken|brouwersgracht 329|8
+-|Mission Fashion|kleding|corridor 1|7
+-|Qemmo - Style for Men|kleding|corridor 2|7
+-|Tuunte|kleding|corridor 6|7
+norah|||corridor 7|7
+-|Happy|super|corridor 15|7
+jamin|||corridor 40|5.5
+-|Manfield|schoenen|corridor 44|7
+only|||corridor 45|7
+-|Toet Junior Store|kleding|corridor 48|7
+-|DW Denim Store|kleding|corridor 49|7
+hansanders|||corridor 52|6
+-|Welcom bij van Wolfswinkel|telefoon|corridor 53|5
+jonesjones|||corridor 55|7
+-|Die Grenze|discount|corridor 56|11
+-|De Duck|eten|corridor 60|7
+-|Rein Veenendaal|fietsen|davidsplein 1|8
+-|Rinie Kappers|kapper|davidsplein 6|5.5
+-|Bodywear Superstore|kleding|davidsplein 9|7
+cena|||de korenbeurs 6|7
+-|De Wildernis|bloemen|de reede 55|14
+-|Restaurant Mucha|eten|de sterke arm 1|7
+-|Theehuis Bij Kees en Sien|koffie|dijkstraat 115|6.5
+-|Restaria Zuid|snack|dr. colijnstraat 39|6
+-|The Fishery|snack|dr. slotemaker de bruïneplein 2|6
+-|Valentino Flowershop|bloemen|dr. slotemaker de bruïneplein 3|6
+-|Slagerij van der Geer|slager|dr. slotemaker de bruïneplein 9|6
+dominos|||dr. slotemaker de bruïneplein 11|6
+-|Casa Mia|snack|dr. slotemaker de bruïneplein 13|6
+kruidvat|||dr. slotemaker de bruïneplein 15|8
+terstal|||dr. slotemaker de bruïneplein 23|7
+-|Soap & Spices|drogist|dr. slotemaker de bruïneplein 25|8
+-|Twenty 7|kleding|dr. slotemaker de bruïneplein 27|7
+-|De Koopman|super|dr. slotemaker de bruïneplein 29|6.5
+primera|||dr. slotemaker de bruïneplein 31|6
+aldi|||dr. slotemaker de bruïnestraat 2|12
+-|Kapper Hair & Looks|kapper|dr. slotemaker de bruïnestraat 7|5.5
+-|Onze Winkel Zuid|super|dr. slotemaker de bruïnestraat 9|7
+jumbo|||dr. slotemaker de bruïnestraat 20|12
+-|Woord en Daad Winkel|kringloop|dr. slotemaker de bruïnestraat 24|9
+-|Kapper Amin|kapper|fluitersstraat 76|5.5
+-|Safari Mesob|eten|fluitersstraat 80|7
+-|Dorcas|kringloop|fokkerstraat 14|8
+-|Cafetaria De Punt|eten|frans halslaan 24|7
+-|Gulf Store|super|gildetrom 2|7
+-|Herman's Autoservice|garage|gildetrom 13|9
+-|Cafetaria 't Hoekje|snack|gortstraat 47|6
+-|Prominent|bed|groeneveldselaan 19|8
+-|KeukenConcurrent|koken|groeneveldselaan 21|8
+-|Topvloeren|bouw|groeneveldselaan 23|8
+-|Directlampen.nl|bed|groeneveldselaan 25|8
+-|Welkoop|bloemen|groeneveldselaan 27|14
+-|Bakhuus de Boulevard|eten|groeneveldselaan 31|7
+-|Karwei|bouw|groeneveldselaan 33|14
+-|I-KOOK|koken|groeneveldselaan 35|8
+-|Tulp Keukens|koken|groeneveldselaan 35|8
+-|La Maison|cadeau|groeneveldselaan 37|6.5
+-|Toolstation|bouw|groeneveldselaan 37|14
+-|Tuinmeubelshop|bed|groeneveldselaan 37|8
+-|Leen Bakker|bed|groeneveldselaan 39|8
+-|totaalBED|bed|groeneveldselaan 41|8
+-|Hairline Haarverzorging|kapper|het overslag 64|5.5
+-|Kledingreparatie|naai|het overslag 68|5.5
+-|Barbershop Veenendaal|kapper|het overslag 74|5.5
+-|Tribute|kleding|hoofdstraat 1|7
+-|Boavista|kleding|hoofdstraat 2|7
+-|Klaas Vaak - Bed & Textiel|bed|hoofdstraat 6|8
+iciparis|||hoofdstraat 7|6
+-|Esprit|kleding|hoofdstraat 8|7
+athletesfoot|||hoofdstraat 9|7
+-|Fone Zone|telefoon|hoofdstraat 10|5
+-|Van Dal|kleding|hoofdstraat 12|7
+douglas|||hoofdstraat 13|6
+-|Ter Horst van Geel|kleding|hoofdstraat 14|7
+-|JDY|kleding|hoofdstraat 16|7
+-|Men at Work|kleding|hoofdstraat 20|7
+hunkemoller|||hoofdstraat 22|7
+-|VILA|kleding|hoofdstraat 23|7
+-|State of Art|kleding|hoofdstraat 24|7
+-|Olala Chocola|snoep|hoofdstraat 25|5.5
+-|Puur Blauw|kleding|hoofdstraat 26|7
+zeeman|||hoofdstraat 26|7
+-|Hiensch|kleding|hoofdstraat 27|7
+etos|||hoofdstraat 28|8
+bruna|||hoofdstraat 29|7
+wibra|||hoofdstraat 29|7
+hema|||hoofdstraat 30|12
+intertoys|||hoofdstraat 31|7
+-|Jack & Jones|kleding|hoofdstraat 34|7
+-|Big Bread Kitchen|snack|hoofdstraat 37|6
+hm|||hoofdstraat 39|7
+-|van Uffelen Mode|kleding|hoofdstraat 42|7
+jeanscentre|||hoofdstraat 43|7
+-|Lunchroom 0318|eten|hoofdstraat 48|7
+-|Versteeg Outlet|kleding|hoofdstraat 52|7
+-|Lincherie|kleding|hoofdstraat 55|7
+-|Sandwich|kleding|hoofdstraat 59|7
+annavantoor|||hoofdstraat 60|7
+-|Schuurman Schoenen|schoenen|hoofdstraat 61|7
+boekenvoordeel|||hoofdstraat 62|7
+-|Lucardi|juwelier|hoofdstraat 64|5.5
+solow|||hoofdstraat 65|11
+-|Cecil|kleding|hoofdstraat 66|7
+kruidvat|||hoofdstraat 67|8
+open32|||hoofdstraat 68|7
+-|Basic-life|kleding|hoofdstraat 70|7
+specsavers|||hoofdstraat 71|6
+shoeby|||hoofdstraat 72|7
+-|De Kaasstolp|kaas|hoofdstraat 75|5.5
+-|WE|kleding|hoofdstraat 78|7
+ziengs|||hoofdstraat 79|7
+msmode|||hoofdstraat 81|7
+-|Score|kleding|hoofdstraat 82|7
+-|Socks & Shorts|kleding|hoofdstraat 83|7
+-|eyes + more|optiek|hoofdstraat 85|6
+gerryweber|||hoofdstraat 87|7
+sting|||hoofdstraat 88|7
+-|Janse Mode Women|kleding|hoofdstraat 89|7
+grandoptical|||hoofdstraat 89|6
+-|Laméris|juwelier|hoofdstraat 91|5.5
+-|Purdey Veenendaal|kleding|hoofdstraat 92|7
+-|van Keulen Schoenen|schoenen|hoofdstraat 93|7
+-|Zuivelhoeve|kaas|hoofdstraat 94|5.5
+-|GSM reparatie shop|telefoon|hoofdstraat 95|5
+-|Van Boordt Lederwaren|kleding|hoofdstraat 98|7
+-|De Goudreinet|super|hoofdstraat 102|6.5
+-|Discus|dieren|hoofdstraat 106|7
+subway|||hoofdstraat 107|6
+-|Délifrance|eten|hoofdstraat 109|7
+-|Quindici|kleding|hoofdstraat 110|7
+-|Eetcafé De Taveerne|eten|hoofdstraat 111|7
+kippie|||hoofdstraat 113|6
+-|Fitness Kleding Sjop|kleding|hoofdstraat 118|7
+-|Asia Nails & Spa|schoonheid|hoogstraat 2|6
+-|Cut and More|kapper|hoogstraat 6|5.5
+-|Carien home & kado|cadeau|hoogstraat 7|6
+-|Skarpa Schoenmode|schoenen|hoogstraat 8|7
+-|Room108|bed|hoogstraat 9|8
+-|Used Products Veenendaal|kringloop|hoogstraat 10|9
+-|Jerommeke|snack|hoogstraat 11|6
+livera|||hoogstraat 12|7
+-|Star Luna|snack|hoogstraat 13|6
+-|Van Woerden Wonen|bed|hoogstraat 20|8
+-|Horlogerie van Manen|juwelier|hoogstraat 28|5.5
+-|Sano Rice|snoep|inductorstraat 72|5.5
+-|Zeldzaam|eten|j.g. sandbrinkstraat 1|7
+-|Namastey India|eten|j.g. sandbrinkstraat 2|7
+-|Eetcafe Het Zwarte Schaap|eten|j.g. sandbrinkstraat 3|7
+-|Eetcafe Skeutje Bij|eten|j.g. sandbrinkstraat 4|7
+-|TR3S|eten|j.g. sandbrinkstraat 5|7
+-|Heinde|eten|j.g. sandbrinkstraat 6|7
+-|Phoenix Express|eten|j.g. sandbrinkstraat 7|7
+-|TIGA streetfood|eten|j.g. sandbrinkstraat 35|7
+-|Valentino|eten|j.g. sandbrinkstraat 35|7
+-|OMEGA|eten|j.g. sandbrinkstraat 43|7
+-|Döner Corner|snack|j.g. sandbrinkstraat 49|6
+-|Hoogvliet|super|j.p.c. leinweberstraat 6|12
+-|El Rancho|eten|jan steenlaan 73|7
+-|Casa Ummi|eten|kees stipplein 6|7
+-|'t Zusje|eten|kerkewijk 8|7
+-|Prummel Optiversum|optiek|kerkewijk 15|6
+-|Cafetaria & Grillroom Tent|snack|kerkewijk 17|6
+-|Lunchcafé Ups & Downies|eten|kerkewijk 17|7
+-|Markanti Hair & Beauty|schoonheid|kerkewijk 27|6
+-|Sushi Modo|eten|kerkewijk 27|7
+-|Valentino|ijs|kerkewijk 29|5.5
+-|The Wingsman|snack|kerkewijk 37|6
+-|Nieuw China|eten|kerkewijk 54|7
+newyorkpizza|||kerkewijk 68|6
+-|Grand Café De Markt|eten|markt 7|7
+vanharen|||markt 17|7
+-|LEF! Smoothie & Lunchbar|eten|markt 18|7
+-|Autobedrijf Van Neerbos|auto|munnikenweg 2|12
+-|Hejaprijo Nagelstudio|schoonheid|munnikenweg 2|6
+-|Cafetaria De Molen|eten|nieuweweg 77|7
+-|Kapsalon Caroline|kapper|nieuweweg 83|5.5
+-|Leppers Zonwering|bouw|nieuweweg 85|7
+dominos|||nieuweweg 89|6
+-|Valentino Flowershop|bloemen|nieuweweg 100|6
+-|Da Asporto Pizza|eten|nieuweweg 153|7
+-|De smaak van India|eten|nieuweweg 193|7
+-|Mexime Mode|kleding|passage 11|7
+kruidvat|||passage 38|8
+-|CandyShop|snoep|passage 46|5.5
+ah|||passage 50|12
+scapino|||passage 56|7
+-|Eye Wish|optiek|passage 58|6
+only|||passage 62|7
+-|Het Kaashuis|kaas|passage 63|5.5
+-|Visspecialist Corridor|snack|passage 65|5.5
+hollandbarrett|||passage 66|6
+kippie|||passage 67|6
+-|Roelofsen Bloemen|bloemen|passage 69|6
+-|Petit Restaurant De Buffel|snack|passage 77|6
+tui|||passage 79|6
+-|Alive Kappers|kapper|passage 85|5.5
+-|Handyman|elektro|passage 89|9
+bonita|||passage 91|7
+-|VakantieXperts|reis|passage 93|6
+-|Almidan Aldimaschki|eten|patrimoniumlaan 9|7
+dirk|||patrimoniumlaan 25|8
+-|Cupcakerij|kaas|patrimoniumlaan 32|5.5
+-|Ziya's Place|snack|patrimoniumlaan 34|6
+-|Da Gigi|eten|patrimoniumlaan 36|7
+-|Roelofsen Bloemen|bloemen|patrimoniumlaan 45|6
+-|City Look|kapper|patrimoniumlaan 71|5.5
+-|Tanger|slager|prins bernhardlaan 4|6
+-|Somatci|eten|prins bernhardlaan 8|7
+-|Mistique Haarmode|kapper|prins bernhardlaan 22|5.5
+-|Boekhandel De Rank|boeken|prins bernhardlaan 28|7
+-|Beautiful by Malou|schoonheid|prins bernhardlaan 34|6
+-|Kapsalon Haar-zaak|kapper|prins bernhardlaan 34|5.5
+-|Achterberg brood & banket|bakker|prins bernhardlaan 46|6
+-|Computershop Veenendaal|elektro|prins bernhardlaan 48|6
+-|Liefde & Ambacht|kaas|prins bernhardlaan 50|5.5
+-|Slagerij van Doorn|slager|prins bernhardlaan 52|6
+-|Poelier de Munt|slager|prins bernhardlaan 58|6
+-|van de Kraats|drogist|prins bernhardlaan 62|8
+-|Schoonheidssalon|schoonheid|prins bernhardlaan 64|6
+-|De Bonnefooi|eten|prins bernhardlaan 76|7
+-|Lovly Hair|kapper|prins bernhardlaan 105|5.5
+-|Golden House|eten|prins willem-alexanderpark 465|7
+jumbo|||prins willem-alexanderpark 617|12
+-|Toko Veenendaal|eten|scheepjeshof 2|7
+-|Jac Hensen|kleding|scheepjeshof 6|7
+-|Kapsalon Goodlooking|kapper|scheepjeshof 20|5.5
+-|Okay|kleding|scheepjeshof 24|7
+-|Popup Bookstore|boeken|scheepjeshof 24|7
+-|DekaMarkt|super|scheepjeshof 30|12
+action|||scheepjeshof 34|11
+-|BrainWash|kapper|scheepjeshof 36|5.5
+-|Shams Telecom|telefoon|scheepjeshof 38|5
+aldi|||scheepjeshof 40|12
+-|Takko Fashion|kleding|scheepjeshof 52|7
+-|KiK|kleding|scheepjeshof 60|7
+-|Winants schoenen|schoenen|scheepjeshof 68|7
+-|Amazing kids|kleding|scheepjeshof 72|7
+-|Isla Moda|kleding|scheepjeshof 74|7
+-|Nicky's|kleding|scheepjeshof 84|7
+-|Lovely Fashion|kleding|scheepjeshof 90|7
+-|Panadero|eten|scheepjeshof 96|7
+-|Kiyoshi|eten|synagogestraat 55|7
+-|Bloosz B.V.|juwelier|thoomesplein 1|5.5
+-|Grandcafé Karakter|koffie|thoomesplein 2|6.5
+-|IJssalon ZAZU|ijs|thoomesplein 3|5.5
+barista|||thoomesplein 5|6.5
+-|Ritmeester|eten|thoomesplein 6|7
+-|Grand cafe de Kei|eten|tuinstraat 16|7
+-|De Avond|eten|tuinstraat 21|7
+-|Grillroom Aladin|eten|tuinstraat 111|7
+-|OVIT Shop|elektro|tuinstraat 115|9
+-|Van Beek Rijwielen|fietsen|valleistraat 12|8
+-|Cafetaria De Vallei|snack|valleistraat 105|6
+-|Koffiebar de Zwaluw|koffie|veenslag 2|6.5
+hema|||veenslag 3|12
+-|Bakkerij De Jong|bakker|veenslag 4|6
+-|Keurslagerij|slager|veenslag 5|6
+ah|||veenslag 7|12
+-|Textielhuis Muller|kleding|veenslag 8|7
+-|Groente en Fruit|super|veenslag 10|6.5
+-|Kapsalon Karelse|kapper|veenslag 12|5.5
+-|Harten 5|kleding|veenslag 14|7
+-|Prummel Optiek|optiek|veenslag 14|6
+-|Bike Totaal Dirk Methorst|fietsen|veenslag 15|8
+hansanders|||veenslag 17|6
+zeeman|||veenslag 52|7
+-|La Promenade|snack|veenslag 72|6
+-|Sportcafé de Buurman-West|koffie|veenslag 72|6.5
+-|De Kaasproeverij|kaas|veenslag 74|5.5
+etos|||veenslag 74|8
+-|Roelofsen Bloemen|bloemen|veenslag 76|6
+-|Mike's Poolcafé|koffie|veenslag 82|6.5
+bruna|||veenslag 86|7
+kruidvat|||veenslag 88|8
+-|Speksnijder|kleding|verlaat 2|7
+-|Le Chapeau|kleding|verlaat 5|7
+-|Take a Break|snack|verlaat 23|6
+-|Nakoyashi|eten|verlaat 27|7
+-|Lotus|eten|verlaat 57|7
+-|Odin|super|vijgendam 2|7
+-|Autobedrijf S.A. Pietjouw|auto|wageningselaan 2|12
+-|Sunday's Veenendaal|schoonheid|wolweg 59|6
+-|De Heeren van 17|koffie|zandstraat 1|6.5
+-|Ruby Telecom|telefoon|zandstraat 9|5
+-|Gul Hairstyling|kapper|zandstraat 11|5.5
+-|Cafetaria 't Huus 2.0|snack|zandstraat 15|6
+-|Archie's Place|snack|zandstraat 21|6
+-|Haarstudio Veenendaal|kapper|zandstraat 23|5.5
+-|Haarstudio|kapper|zandstraat 27|5.5
+-|Bakkerij Ak Kardesler|bakker|zandstraat 33|6
+-|Royal Restaurant-Pizzeria|eten|zandstraat 39|7
+-|Mariah Isabel Salon|schoonheid|zandstraat 52|6
+-|Studio Maeve|schoonheid|zandstraat 52|6
+-|Herenkapsalon Hamid|kapper|zandstraat 53|5.5
+-|Lisette Hair & Beauty|kapper|zandstraat 60|5.5
+-|Della Chef|eten|zandstraat 86|7
+-|Snackbar Pinnokio|snack|zandstraat 86|6
+-|Capelleveen Mode|kleding|zandstraat 100|7
+-|Kringloopwinkel|kringloop|zandstraat 115|9
+-|De Turkse Schaar|kapper|zandstraat 125|5.5
+-|Barbershop 0318|kapper|zandstraat 129|5.5
+-|'t Haverland|bakker|zandstraat 131|6
+-|Snackbar van Engelenburg|snack|zuivelstraat 26|6
+-|Bollo Panino|snack|zwaaiplein 1|6
+-|Seafood Palace|snack|zwaaiplein 3|5.5

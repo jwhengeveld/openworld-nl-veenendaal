@@ -1,0 +1,5 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/inhoud.schema.json",
+  "ov": true,
+  "bussen": ["1  Station De Klomp","4  Ede Station","83  Station De Klomp","87  Rhenen","350  Utrecht CS","350  Elst","380  Amersfoort CS","505  Lunteren Station","505  Overberg","680  Amersfoort","680  Rhenen","N8  Wageningen"]
+}
