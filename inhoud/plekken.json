@@ -1,7 +1,435 @@
 {
   "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/inhoud.schema.json",
-  "plekken": [["oudekerk","Oude Kerk",508,14,30,"Kerkgebouw aan de Markt 9b in het centrum van Veenendaal (OpenStreetMap / AHN-piek 20,1 m)."],["gemeentehuis","Gemeentehuis Veenendaal",790,258,34,"Gemeentehuis van Veenendaal aan het Raadhuisplein 1 (OpenStreetMap)."],["cultuurfabriek","De Cultuurfabriek & Bibliotheek",915,-152,34,"Bibliotheek Veenendaal en De Muzen aan het Kees Stipplein 74 (OpenStreetMap / Wikidata)."],["lampegiet","Theater De Lampegiet",477,179,32,"Theater aan de Kerkewijk 10 in het centrum van Veenendaal (OpenStreetMap / Wikidata)."],["vriendschap","Korenmolen De Vriendschap",429,-897,28,"Molen ten noorden van het centrum van Veenendaal (OpenStreetMap / AHN-piek 28,2 m)."],["nieuwemolen","De Nieuwe Molen",615,-637,28,"Molen in het noordoosten van Veenendaal (OpenStreetMap / AHN-piek 26,5 m)."],["station-centrum","Station Veenendaal Centrum",213,676,36,"Treinstation aan de NS Sprinter-lijn (S73 en S74) in Veenendaal."],["station-west","Station Veenendaal West",-992,-222,36,"Treinstation aan de NS Sprinter-lijn in Veenendaal-West."],["markt","Markt",508,-12,32,"Centraal plein rond de Oude Kerk met winkels en horeca."],["hoofdstraat","Hoofdstraat",690,-110,30,"De winkelstraat door het koopcentrum van Veenendaal."],["scheepjeshof","Scheepjeshof",880,-340,28,"Winkelgebied aan de noordoostkant van het centrum."],["corridor","Corridor",640,-190,26,"Overdekt winkelgedeelte tussen Hoofdstraat en Passage."],["brouwersgracht","Brouwersgracht",740,-310,28,"Winkelstraat langs het water aan de noordzijde van het centrum."],["brandweer","Brandweerkazerne Veenendaal",662,932,30,"Brandweerkazerne aan de Industrielaan 18 (OpenStreetMap)."],["politie","Politiebureau Veenendaal",757,428,30,"Politiebureau aan Boompjesgoed 12 (OpenStreetMap)."],["zwembad-vallei","Zwembad De Vallei",-267,-21,34,"Zwembad aan de westkant van het centrum (OpenStreetMap)."],["sporthal-west","Sporthal West",-925,-240,30,"Sporthal aan Veenslag 72A nabij station Veenendaal West (OpenStreetMap)."],["sportpark-panhuis","Sportpark Panhuis",-485,-238,42,"Sportpark in het noordwesten van Veenendaal (OpenStreetMap)."],["groene-velden","Sportpark De Groene Velden",1476,949,42,"Sportpark en Stadspark in het oosten van Veenendaal (OpenStreetMap)."],["rembrandt","Rembrandt College",60,526,32,"Middelbare school aan de Rembrandtlaan 2 (OpenStreetMap)."],["ichthus","Ichthus College Veenendaal",-1316,-166,32,"Middelbare school in Veenendaal-West (OpenStreetMap / Wikidata)."],["clv","Christelijk Lyceum Veenendaal",10,1476,32,"Middelbare school aan de Kerkewijk 149 (OpenStreetMap / Wikidata)."],["brugkerk","Brugkerk",436,317,26,"Kerkgebouw aan de Kerkewijk 18 (OpenStreetMap)."],["julianakerk","Julianakerk",1016,-369,26,"Kerkgebouw aan de Prins Bernhardlaan 26 (OpenStreetMap / Wikidata)."],["adventkerk","Adventkerk",525,625,26,"Kerkgebouw aan Vijftien Morgen 51 (OpenStreetMap / Wikidata)."],["vredeskerk","Vredeskerk",108,1203,26,"Kerkgebouw aan de Kerkewijk 125 (OpenStreetMap / Wikidata)."]],
-  "fotoplekken": ["oudekerk","gemeentehuis","cultuurfabriek","lampegiet","vriendschap","nieuwemolen","station-centrum","station-west","hoofdstraat","politie","rembrandt","ichthus"],
-  "wijzers": [["Ede",8145,-1784],["Rhenen",1534,7683],["Utrecht",-29116,-7210],["Amersfoort",-10859,-14453],["Woudenberg",-8940,-6076],["Wageningen",8217,6304],["Scherpenzeel",-4025,-5869],["Bennekom",8939,2864]],
-  "titelbeelden": [{"d":13,"u":10.5,"f":54,"a":[545,20,66],"b":[532,22,50],"k":[514,14,15],"l":[514,16,15]},{"d":13,"u":16.5,"f":56,"a":[476,22,-840],"b":[456,24,-860],"k":[429,14,-897],"l":[429,16,-897]},{"d":12,"u":12,"f":54,"a":[842,16,322],"b":[820,18,300],"k":[790,8,258],"l":[790,10,258]},{"d":13,"u":18.5,"f":56,"a":[968,18,-92],"b":[948,20,-116],"k":[915,8,-152],"l":[915,10,-152]}]
+  "plekken": [
+    [
+      "oudekerk",
+      "Oude Kerk",
+      508,
+      14,
+      30,
+      "Kerkgebouw aan de Markt 9b in het centrum van Veenendaal (OpenStreetMap / AHN-piek 20,1 m)."
+    ],
+    [
+      "gemeentehuis",
+      "Gemeentehuis Veenendaal",
+      790,
+      258,
+      34,
+      "Gemeentehuis van Veenendaal aan het Raadhuisplein 1 (OpenStreetMap)."
+    ],
+    [
+      "cultuurfabriek",
+      "De Cultuurfabriek & Bibliotheek",
+      915,
+      -152,
+      34,
+      "Bibliotheek Veenendaal en De Muzen aan het Kees Stipplein 74 (OpenStreetMap / Wikidata)."
+    ],
+    [
+      "stadsmuseum",
+      "Stadsmuseum Veenendaal",
+      915,
+      -144,
+      24,
+      "Stadsmuseum aan het Kees Stipplein in het centrum van Veenendaal (OpenStreetMap)."
+    ],
+    [
+      "lampegiet",
+      "Theater De Lampegiet",
+      477,
+      179,
+      32,
+      "Theater aan de Kerkewijk 10 in het centrum van Veenendaal (OpenStreetMap / Wikidata)."
+    ],
+    [
+      "vriendschap",
+      "Korenmolen De Vriendschap",
+      428,
+      -897,
+      28,
+      "Molen ten noorden van het centrum van Veenendaal (OpenStreetMap / AHN-piek 28,2 m)."
+    ],
+    [
+      "nieuwemolen",
+      "De Nieuwe Molen",
+      617,
+      -639,
+      28,
+      "Molen in het noordoosten van Veenendaal (OpenStreetMap / AHN-piek 26,5 m)."
+    ],
+    [
+      "station-centrum",
+      "Station Veenendaal Centrum",
+      213,
+      676,
+      36,
+      "Treinstation aan de NS Sprinter-lijn (S73 en S74) in Veenendaal."
+    ],
+    [
+      "station-west",
+      "Station Veenendaal West",
+      -992,
+      -222,
+      36,
+      "Treinstation aan de NS Sprinter-lijn in Veenendaal-West."
+    ],
+    [
+      "markt",
+      "Markt",
+      508,
+      -12,
+      32,
+      "Centraal plein rond de Oude Kerk met winkels en horeca."
+    ],
+    [
+      "hoofdstraat",
+      "Hoofdstraat",
+      690,
+      -110,
+      30,
+      "De winkelstraat door het koopcentrum van Veenendaal."
+    ],
+    [
+      "scheepjeshof",
+      "Scheepjeshof",
+      880,
+      -340,
+      28,
+      "Winkelgebied aan de noordoostkant van het centrum."
+    ],
+    [
+      "corridor",
+      "Corridor",
+      640,
+      -190,
+      26,
+      "Overdekt winkelgedeelte tussen Hoofdstraat en Passage."
+    ],
+    [
+      "brouwersgracht",
+      "Brouwersgracht",
+      740,
+      -310,
+      28,
+      "Winkelstraat langs het water aan de noordzijde van het centrum."
+    ],
+    [
+      "brandweer",
+      "Brandweerkazerne Veenendaal",
+      662,
+      932,
+      30,
+      "Brandweerkazerne aan de Industrielaan 18 (OpenStreetMap)."
+    ],
+    [
+      "politie",
+      "Politiebureau Veenendaal",
+      757,
+      428,
+      30,
+      "Politiebureau aan Boompjesgoed 12 (OpenStreetMap)."
+    ],
+    [
+      "zwembad-vallei",
+      "Zwembad De Vallei",
+      -267,
+      -21,
+      34,
+      "Zwembad aan de westkant van het centrum (OpenStreetMap)."
+    ],
+    [
+      "sporthal-west",
+      "Sporthal West",
+      -925,
+      -240,
+      30,
+      "Sporthal aan Veenslag 72A nabij station Veenendaal West (OpenStreetMap)."
+    ],
+    [
+      "sporthal-oost",
+      "Sporthal Oost",
+      2437,
+      -49,
+      32,
+      "Sporthal en ontmoetingshuis aan Spiesheem 54 in Veenendaal-Oost (OpenStreetMap)."
+    ],
+    [
+      "sportpark-panhuis",
+      "Sportpark Panhuis",
+      -485,
+      -238,
+      42,
+      "Sportpark in het noordwesten van Veenendaal (OpenStreetMap)."
+    ],
+    [
+      "groene-velden",
+      "Sportpark De Groene Velden",
+      1476,
+      949,
+      42,
+      "Sportpark en Stadspark in het oosten van Veenendaal (OpenStreetMap)."
+    ],
+    [
+      "spitsbergen",
+      "Sportpark Spitsbergen",
+      2131,
+      -345,
+      42,
+      "Sportpark in de wijk Spitsbergen (OpenStreetMap)."
+    ],
+    [
+      "rembrandt",
+      "Rembrandt College",
+      60,
+      526,
+      32,
+      "Middelbare school aan de Rembrandtlaan 2 (OpenStreetMap)."
+    ],
+    [
+      "ichthus",
+      "Ichthus College Veenendaal",
+      -1316,
+      -166,
+      32,
+      "Middelbare school in Veenendaal-West (OpenStreetMap / Wikidata)."
+    ],
+    [
+      "clv",
+      "Christelijk Lyceum Veenendaal",
+      10,
+      1476,
+      32,
+      "Middelbare school aan de Kerkewijk 149 (OpenStreetMap / Wikidata)."
+    ],
+    [
+      "brugkerk",
+      "Brugkerk",
+      436,
+      317,
+      26,
+      "Kerkgebouw aan de Kerkewijk 18 (OpenStreetMap)."
+    ],
+    [
+      "julianakerk",
+      "Julianakerk",
+      1016,
+      -369,
+      26,
+      "Kerkgebouw aan de Prins Bernhardlaan 26 (OpenStreetMap / Wikidata)."
+    ],
+    [
+      "adventkerk",
+      "Adventkerk",
+      525,
+      625,
+      26,
+      "Kerkgebouw aan Vijftien Morgen 51 (OpenStreetMap / Wikidata)."
+    ],
+    [
+      "vredeskerk",
+      "Vredeskerk",
+      108,
+      1203,
+      26,
+      "Kerkgebouw aan de Kerkewijk 125 (OpenStreetMap / Wikidata)."
+    ],
+    [
+      "basiliek",
+      "De Basiliek",
+      1174,
+      -1494,
+      34,
+      "Kerk- en evenementengebouw aan de Wiltonstraat 56 (OpenStreetMap)."
+    ],
+    [
+      "pnielkerk",
+      "Pniëlkerk",
+      1711,
+      475,
+      26,
+      "Kerkgebouw aan de Ghandistraat 2 (OpenStreetMap)."
+    ],
+    [
+      "leersumschool",
+      "C.P. van Leersumschool",
+      2080,
+      -843,
+      26,
+      "Basisschool aan de Willem Barentszstraat 70 in Dragonder Noord (OpenStreetMap)."
+    ],
+    [
+      "windroos",
+      "SBO de Windroos",
+      1729,
+      121,
+      26,
+      "School aan Zuiderkruis 740 (OpenStreetMap)."
+    ],
+    [
+      "deburcht",
+      "De Burcht (Petenbos)",
+      57,
+      2133,
+      26,
+      "Basisschool aan de Margaretha Turnorlaan 5 in Petenbos (OpenStreetMap)."
+    ]
+  ],
+  "fotoplekken": [
+    "oudekerk",
+    "gemeentehuis",
+    "cultuurfabriek",
+    "lampegiet",
+    "vriendschap",
+    "nieuwemolen",
+    "station-centrum",
+    "station-west",
+    "sporthal-oost",
+    "basiliek",
+    "deburcht",
+    "politie"
+  ],
+  "wijzers": [
+    [
+      "Ede",
+      8145,
+      -1784
+    ],
+    [
+      "Rhenen",
+      1534,
+      7683
+    ],
+    [
+      "Utrecht",
+      -29116,
+      -7210
+    ],
+    [
+      "Amersfoort",
+      -10859,
+      -14453
+    ],
+    [
+      "Woudenberg",
+      -8940,
+      -6076
+    ],
+    [
+      "Wageningen",
+      8217,
+      6304
+    ],
+    [
+      "Scherpenzeel",
+      -4025,
+      -5869
+    ],
+    [
+      "Bennekom",
+      8939,
+      2864
+    ]
+  ],
+  "titelbeelden": [
+    {
+      "d": 13,
+      "u": 10.5,
+      "f": 54,
+      "a": [
+        545,
+        20,
+        66
+      ],
+      "b": [
+        532,
+        22,
+        50
+      ],
+      "k": [
+        514,
+        14,
+        15
+      ],
+      "l": [
+        514,
+        16,
+        15
+      ]
+    },
+    {
+      "d": 13,
+      "u": 16.5,
+      "f": 56,
+      "a": [
+        476,
+        22,
+        -840
+      ],
+      "b": [
+        456,
+        24,
+        -860
+      ],
+      "k": [
+        428,
+        14,
+        -897
+      ],
+      "l": [
+        428,
+        16,
+        -897
+      ]
+    },
+    {
+      "d": 12,
+      "u": 12.0,
+      "f": 54,
+      "a": [
+        842,
+        16,
+        322
+      ],
+      "b": [
+        820,
+        18,
+        300
+      ],
+      "k": [
+        790,
+        8,
+        258
+      ],
+      "l": [
+        790,
+        10,
+        258
+      ]
+    },
+    {
+      "d": 13,
+      "u": 18.5,
+      "f": 56,
+      "a": [
+        968,
+        18,
+        -92
+      ],
+      "b": [
+        948,
+        20,
+        -116
+      ],
+      "k": [
+        915,
+        8,
+        -152
+      ],
+      "l": [
+        915,
+        10,
+        -152
+      ]
+    }
+  ]
 }

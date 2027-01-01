@@ -1,11 +1,11 @@
 <!-- gemaakt met uitgeven; haal deze regel weg als je het zelf wilt bijhouden -->
 # Veenendaal
 
-Veenendaal op ware grootte (3 × 3 km), met de Oude Kerk, Korenmolen De Vriendschap, De Nieuwe Molen, het Gemeentehuis, De Cultuurfabriek, Theater De Lampegiet, NS-stations Veenendaal Centrum & West (met rijdende Sprinters), 9 buslijnen (U-OV & RRReis), scholen en 368 winkels.
+Hele gemeente Veenendaal (19,72 km², 38 buurten, 70.526 inw.) met de Oude Kerk, twee molens, Gemeentehuis, Cultuurfabriek, Lampegiet, 3 NS-stations (incl. IC/ICE De Klomp), A12, 9 buslijnen, scholen en 411 winkels.
 
 [![Speel deze stad](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl-veenendaal)
 
-Versie 1.0.0, 46 MB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.1.0, 85 MB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -21,7 +21,7 @@ In `pack.json` staat van elk bestand de grootte en een controlegetal (SHA-256). 
 
 Staat er in `pack.json` een hoger nummer bij `versie`, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.
 
-`engineMin` (hier 2.8.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
+`engineMin` (hier 2.9.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
 
 Iedereen kan dit pakket toevoegen door in het spel `jwhengeveld/openworld-nl-veenendaal` in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in `aanbod.json` van de engine zet.
 
@@ -36,12 +36,13 @@ Meer hierover: [het formaat van een pakket](https://github.com/jwhengeveld/openw
 
 ## Bronnen en licentie
 
-- BGT, BAG, AHN, 3D Basisvoorziening en luchtfoto: Kadaster, PDOK, Het Waterschapshuis en Beeldmateriaal Nederland (CC BY 4.0 / Publiek Domein)
+- BGT, BAG, AHN, 3D Basisvoorziening, Bestuurlijke Gebieden en luchtfoto: Kadaster, PDOK, Het Waterschapshuis en Beeldmateriaal Nederland (CC BY 4.0 / Publiek Domein)
 - Kaartgegevens, winkels, scholen, kerken, molens en openbare gebouwen: © OpenStreetMap-bijdragers (ODbL)
 - Verkeersborden: NDW (CC0 1.0)
+- Snelweg A12: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand (CC0)
 - Buurtgrenzen en dichtheid: CBS 2024 (CC BY 4.0)
-- Dienstregeling treinen en buslijnen: OVapi GTFS / Stichting OpenGeo (NS Sprinter, U-OV, RRReis)
-- Monumenten en voorzieningen: Wikidata (CC0)
+- Dienstregeling treinen en buslijnen: OVapi GTFS / Stichting OpenGeo (NS Sprinter/IC, U-OV, RRReis)
+- Monumenten en kunstwerken: Wikidata (CC0)
 
 - gegevens: ODbL-1.0 / CC BY 4.0 / CC0
 - code: MIT
@@ -54,9 +55,9 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 ## English
 
-Veenendaal at full scale (3 × 3 km), featuring the Oude Kerk, De Vriendschap and De Nieuwe Molen windmills, Town Hall, De Cultuurfabriek, Theater De Lampegiet, NS railway stations Veenendaal Centrum & West (with running Sprinter trains), 9 bus lines (U-OV & RRReis), schools and 368 shops.
+Full municipality of Veenendaal (19.72 km², 38 neighbourhoods, 70,526 residents) with Oude Kerk, two windmills, Town Hall, Cultuurfabriek, Lampegiet, 3 NS stations (incl. IC/ICE De Klomp), A12 motorway, 9 bus lines, schools and 411 shops.
 
-Version 1.0.0, 46 MB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.1.0, 85 MB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 

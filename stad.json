@@ -4,8 +4,8 @@
   "naam": "Veenendaal",
   "regio": "Utrecht, NL",
   "bron": "nl",
-  "versie": "1.0.0",
-  "engineMin": "2.8.0",
+  "versie": "1.1.0",
+  "engineMin": "2.9.0",
   "rijdt": "rechts",
   "taal": "nl",
   "plek": [
@@ -13,15 +13,15 @@
     5.546021
   ],
   "rd": [
-    165900,
-    448650
+    165900.0,
+    448650.0
   ],
   "tegel": 250,
   "venster": {
-    "x": -1500,
-    "z": -1500,
-    "w": 3000,
-    "h": 3000
+    "x": -2500,
+    "z": -3000,
+    "w": 5750,
+    "h": 6500
   },
   "lagen": [
     "borden",

@@ -23,6 +23,7 @@ action|||brouwersgracht 98|11
 -|Davelaar Sport|sport|brouwersgracht 209|8
 -|Minimoda|kleding|brouwersgracht 234|7
 -|Kvik|koken|brouwersgracht 329|8
+-|Grebbelounge|eten|buursteeg 2|7
 -|Mission Fashion|kleding|corridor 1|7
 -|Qemmo - Style for Men|kleding|corridor 2|7
 -|Tuunte|kleding|corridor 6|7
@@ -38,11 +39,20 @@ hansanders|||corridor 52|6
 jonesjones|||corridor 55|7
 -|Die Grenze|discount|corridor 56|11
 -|De Duck|eten|corridor 60|7
+-|BMN Bouwmaterialen|bouw|cuneraweg 332|9
+-|Van Baaren Diervoeders|dieren|cuneraweg 381|7
 -|Rein Veenendaal|fietsen|davidsplein 1|8
 -|Rinie Kappers|kapper|davidsplein 6|5.5
 -|Bodywear Superstore|kleding|davidsplein 9|7
+-|A.J. Coatings|bouw|de klomp 2|7
+-|Saucijzenbakker de Klomp|bakker|de klomp 2|6
 cena|||de korenbeurs 6|7
 -|De Wildernis|bloemen|de reede 55|14
+-|Frais du jour|super|de smalle zijde 1|7
+-|Quaak Auto's|auto|de smalle zijde 5|12
+-|Zandschulp Zonwering|bouw|de smalle zijde 22|7
+-|Dozon|bouw|de smalle zijde 36|9
+-|Superkeukens|koken|de smalle zijde 70|8
 -|Restaurant Mucha|eten|de sterke arm 1|7
 -|Theehuis Bij Kees en Sien|koffie|dijkstraat 115|6.5
 -|Restaria Zuid|snack|dr. colijnstraat 39|6
@@ -62,13 +72,28 @@ aldi|||dr. slotemaker de bruïnestraat 2|12
 -|Onze Winkel Zuid|super|dr. slotemaker de bruïnestraat 9|7
 jumbo|||dr. slotemaker de bruïnestraat 20|12
 -|Woord en Daad Winkel|kringloop|dr. slotemaker de bruïnestraat 24|9
+-|Eijerkamp|bed|einsteinstraat 1|8
+-|Montèl|bed|einsteinstraat 1|8
+-|Trendhopper|bed|einsteinstraat 1|8
+-|Gamma|bouw|einsteinstraat 2|14
+-|Renault Bochane Veenendaal|auto|einsteinstraat 45|12
 -|Kapper Amin|kapper|fluitersstraat 76|5.5
 -|Safari Mesob|eten|fluitersstraat 80|7
 -|Dorcas|kringloop|fokkerstraat 14|8
 -|Cafetaria De Punt|eten|frans halslaan 24|7
+-|Toyota Van Gent|auto|galileistraat 2|12
+-|Herwers Hyundai Veenendaal|auto|galileistraat 12|12
+-|Stern Mercedes|auto|galileistraat 15|12
+-|Bikebear|fietsen|galileistraat 20|8
+-|De Waal Autogroep|auto|galileistraat 27|12
+-|ROS automotive|auto|galileistraat 28|12
+-|De Waal Autogroep ŠKODA|auto|galileistraat 32|12
+-|Autobedrijf De Groot|auto|galileistraat 46|12
 -|Gulf Store|super|gildetrom 2|7
 -|Herman's Autoservice|garage|gildetrom 13|9
 -|Cafetaria 't Hoekje|snack|gortstraat 47|6
+-|Hugo's Pannenkoeken|eten|grebbeweg 1|7
+-|Restore Kringloop|kringloop|groeneveldselaan 14|9
 -|Prominent|bed|groeneveldselaan 19|8
 -|KeukenConcurrent|koken|groeneveldselaan 21|8
 -|Topvloeren|bouw|groeneveldselaan 23|8
@@ -83,6 +108,15 @@ jumbo|||dr. slotemaker de bruïnestraat 20|12
 -|Tuinmeubelshop|bed|groeneveldselaan 37|8
 -|Leen Bakker|bed|groeneveldselaan 39|8
 -|totaalBED|bed|groeneveldselaan 41|8
+-|Thuisin van Dijk|cadeau|groeneveldselaan 43|6.5
+-|Kringloop Vee|kringloop|groeneveldselaan 45|9
+-|123apparatuur.nl|koken|groeneveldselaan 47|8
+-|Brink Keukens|koken|groeneveldselaan 47|8
+praxis|||groeneveldselaan 49|14
+-|Beter Bed|bed|groeneveldselaan 51|8
+-|Kwantum|bed|groeneveldselaan 53|8
+-|Baenks|bed|groeneveldselaan 55|8
+-|DOK 2|bed|groeneveldselaan 55|8
 -|Hairline Haarverzorging|kapper|het overslag 64|5.5
 -|Kledingreparatie|naai|het overslag 68|5.5
 -|Barbershop Veenendaal|kapper|het overslag 74|5.5
@@ -191,11 +225,18 @@ livera|||hoogstraat 12|7
 -|The Wingsman|snack|kerkewijk 37|6
 -|Nieuw China|eten|kerkewijk 54|7
 newyorkpizza|||kerkewijk 68|6
+-|Restaurant 3 Zussen|eten|kerkewijk 115|7
+-|Brandhof dier & ruiter|dieren|kooiweg 4|7
+-|Autobedrijf Van Kooten|auto|lange dreef 29|12
 -|Grand Café De Markt|eten|markt 7|7
 vanharen|||markt 17|7
 -|LEF! Smoothie & Lunchbar|eten|markt 18|7
+-|Slagerij Ariesen|slager|middellaan 111|6
 -|Autobedrijf Van Neerbos|auto|munnikenweg 2|12
 -|Hejaprijo Nagelstudio|schoonheid|munnikenweg 2|6
+-|Broekhuis Ford Veenendaal|auto|newtonstraat 9|12
+-|Broekhuis Veenendaal|auto|newtonstraat 12|12
+-|Audi De Waal Veenendaal|auto|newtonstraat 25|12
 -|Cafetaria De Molen|eten|nieuweweg 77|7
 -|Kapsalon Caroline|kapper|nieuweweg 83|5.5
 -|Leppers Zonwering|bouw|nieuweweg 85|7
@@ -203,6 +244,11 @@ dominos|||nieuweweg 89|6
 -|Valentino Flowershop|bloemen|nieuweweg 100|6
 -|Da Asporto Pizza|eten|nieuweweg 153|7
 -|De smaak van India|eten|nieuweweg 193|7
+mcdonalds|||nieuweweg-noord 266|6
+-|Pannenkoekenhuis De|eten|nieuweweg-noord 267|7
+-|Brasserie Soof|eten|oude veensegrindweg 76|7
+jumbo|||paddestoelenlaan 40|12
+-|Twins|snack|paddestoelenlaan 54|6
 -|Mexime Mode|kleding|passage 11|7
 kruidvat|||passage 38|8
 -|CandyShop|snoep|passage 46|5.5
@@ -228,6 +274,10 @@ dirk|||patrimoniumlaan 25|8
 -|Da Gigi|eten|patrimoniumlaan 36|7
 -|Roelofsen Bloemen|bloemen|patrimoniumlaan 45|6
 -|City Look|kapper|patrimoniumlaan 71|5.5
+-|Roordink Bedrijfswagens|garage|plesmanstraat 9|9
+-|Auto Kuijer|auto|plesmanstraat 30|12
+-|Emil Frey|auto|plesmanstraat 36|12
+-|Ekris|auto|plesmanstraat 45|12
 -|Tanger|slager|prins bernhardlaan 4|6
 -|Somatci|eten|prins bernhardlaan 8|7
 -|Mistique Haarmode|kapper|prins bernhardlaan 22|5.5
@@ -245,6 +295,22 @@ dirk|||patrimoniumlaan 25|8
 -|Lovly Hair|kapper|prins bernhardlaan 105|5.5
 -|Golden House|eten|prins willem-alexanderpark 465|7
 jumbo|||prins willem-alexanderpark 617|12
+-|Rustpunt 't|koffie|rauweveldseweg 1|6.5
+-|Rustpunt Momo|koffie|renswoudseweg 1|6.5
+-|Bosch Bloemen|bloemen|ronde erf 54|6
+-|Vivant Edwin & Janet|kaarten|ronde erf 56|6
+trekpleister|||ronde erf 58|8
+-|Bakkerij De Jong|bakker|ronde erf 60|6
+-|Willem Geerts Super Snack|snack|ronde erf 64|6
+jumbo|||ronde erf 66|12
+-|Bommm Smaakmakers|eten|ronde erf 88|7
+-|Onze Winkel|super|ronde erf 90|7
+-|SPAR express|super|rondweg-oost 11|7
+-|Bakkerij De Jong|bakker|rondweg-oost 12|6
+burgerking|||rondweg-west 244|6
+-|De Beren|eten|rondweg-west 250|7
+-|Goya Oriental|eten|rondweg-west 256|7
+kfc|||rondweg-west 258|6
 -|Toko Veenendaal|eten|scheepjeshof 2|7
 -|Jac Hensen|kleding|scheepjeshof 6|7
 -|Kapsalon Goodlooking|kapper|scheepjeshof 20|5.5
@@ -263,6 +329,15 @@ aldi|||scheepjeshof 40|12
 -|Nicky's|kleding|scheepjeshof 84|7
 -|Lovely Fashion|kleding|scheepjeshof 90|7
 -|Panadero|eten|scheepjeshof 96|7
+-|De Buurvrouw|snack|spiesheem 54|6
+-|Bosch Car Service De|garage|stationsweg 8|9
+lidl|||stuivenbergheem 1|12
+-|Vivant|kaarten|stuivenbergheem 3|6
+kruidvat|||stuivenbergheem 5|8
+-|Roelofsen Bloemen|bloemen|stuivenbergheem 13|6
+ah|||stuivenbergheem 15|12
+-|AMI Kappers|kapper|stuivenbergheem 17|5.5
+-|Foodmaster|snack|stuivenbergheem 19|6
 -|Kiyoshi|eten|synagogestraat 55|7
 -|Bloosz B.V.|juwelier|thoomesplein 1|5.5
 -|Grandcafé Karakter|koffie|thoomesplein 2|6.5
@@ -275,6 +350,8 @@ barista|||thoomesplein 5|6.5
 -|OVIT Shop|elektro|tuinstraat 115|9
 -|Van Beek Rijwielen|fietsen|valleistraat 12|8
 -|Cafetaria De Vallei|snack|valleistraat 105|6
+-|Restaurant de Rotisserie|eten|veenendaalsestraatweg 50|7
+-|W&G Brinkhorst|slager|veenendaalseweg 1|6
 -|Koffiebar de Zwaluw|koffie|veenslag 2|6.5
 hema|||veenslag 3|12
 -|Bakkerij De Jong|bakker|veenslag 4|6
@@ -303,6 +380,10 @@ kruidvat|||veenslag 88|8
 -|Lotus|eten|verlaat 57|7
 -|Odin|super|vijgendam 2|7
 -|Autobedrijf S.A. Pietjouw|auto|wageningselaan 2|12
+-|Vakgarage Kroon|auto|wageningselaan 34|12
+-|2dehandslaptops.nl|elektro|wageningselaan 46|6
+-|Poppeliers Meubelen|bed|wageningselaan 66|8
+-|De Fuut Veenendaal|eten|waterhuis 2|7
 -|Sunday's Veenendaal|schoonheid|wolweg 59|6
 -|De Heeren van 17|koffie|zandstraat 1|6.5
 -|Ruby Telecom|telefoon|zandstraat 9|5
@@ -324,6 +405,8 @@ kruidvat|||veenslag 88|8
 -|De Turkse Schaar|kapper|zandstraat 125|5.5
 -|Barbershop 0318|kapper|zandstraat 129|5.5
 -|'t Haverland|bakker|zandstraat 131|6
+-|Birlik|super|zuiderkruis 179|12
+-|Frietsalon Zuiderkruis|snack|zuiderkruis 742|6
 -|Snackbar van Engelenburg|snack|zuivelstraat 26|6
 -|Bollo Panino|snack|zwaaiplein 1|6
 -|Seafood Palace|snack|zwaaiplein 3|5.5

@@ -23,7 +23,12 @@
     [-942.5, 436.1, "kerk"],
     [59.5, -526.1, "kantoor"],
     [-1315.9, 166.0, "kantoor"],
-    [10.0, -1486.2, "kantoor"]
+    [10.0, -1486.2, "kantoor"],
+    [1173.5, 1493.7, "kerk"],
+    [1711.3, -475.1, "kerk"],
+    [2436.9, 49.0, "kantoor"],
+    [2080.3, 843.2, "kantoor"],
+    [57.3, -2133.4, "kantoor"]
   ],
   "winkellijst": "veenendaal.txt",
   "lijstStraal": 70,

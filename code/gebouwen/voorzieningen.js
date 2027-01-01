@@ -33,6 +33,15 @@ const ZUILEN = [
   { x: -674.6, z: -783.8, dx: 0, dz: 10, bg: '#7c2d12', fg: '#fff7ed', accent: '#fb923c', l1: 'DE SCHAKEL', l2: 'BASISSCHOOL' },
   { x: -473.8, z: 780.4, dx: 0, dz: 10, bg: '#334155', fg: '#f8fafc', accent: '#facc15', l1: 'PATRIMONIUM', l2: 'SCHOOL' },
   { x: -309.9, z: 188.5, dx: 0, dz: 10, bg: '#7e22ce', fg: '#faf5ff', accent: '#e879f9', l1: 'DE BLINK', l2: 'BASISSCHOOL' },
+  // Extra wijken binnen de volledige gemeentegrens (Oost, Petenbos, Spitsbergen)
+  { x: 2436.9, z: -49.0, dx: 0, dz: 16, bg: '#14532d', fg: '#f0fdf4', accent: '#4ade80', l1: 'SPORTHAL OOST', l2: 'SPIESHEEM 54' },
+  { x: 2131.0, z: -344.5, dx: 0, dz: 14, bg: '#14532d', fg: '#f0fdf4', accent: '#4ade80', l1: 'SPORTPARK', l2: 'SPITSBERGEN' },
+  { x: 2080.3, z: -843.2, dx: 0, dz: 12, bg: '#0f766e', fg: '#f0fdfa', accent: '#5eead4', l1: 'C.P. VAN LEERSUM', l2: 'BASISSCHOOL' },
+  { x: 1728.7, z: 121.3, dx: 0, dz: 12, bg: '#1d4ed8', fg: '#eff6ff', accent: '#93c5fd', l1: 'SBO DE WINDROOS', l2: 'SCHOOL' },
+  { x: 57.3, z: 2133.4, dx: 0, dz: 12, bg: '#9a3412', fg: '#fff7ed', accent: '#fdba74', l1: 'DE BURCHT', l2: 'PETENBOS' },
+  { x: 85.9, z: 2075.3, dx: 0, dz: -12, bg: '#3f6212', fg: '#f7fee7', accent: '#a3e635', l1: 'MOZAÏEK', l2: 'PETENBOS' },
+  { x: 1173.5, z: -1493.7, dx: 0, dz: 18, bg: '#4c1d95', fg: '#faf5ff', accent: '#c084fc', l1: 'DE BASILIEK', l2: 'WILTONSTRAAT 56' },
+  { x: 1711.3, z: 475.1, dx: 0, dz: 14, bg: '#1e293b', fg: '#f8fafc', accent: '#f4b91d', l1: 'PNIËLKERK', l2: 'GHANDISTRAAT 2' },
 ];
 
 export function bouwVoorzieningen(scene) {

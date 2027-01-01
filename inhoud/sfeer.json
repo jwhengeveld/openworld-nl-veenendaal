@@ -1,7 +1,24 @@
 {
   "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/inhoud.schema.json",
-  "dichtheid": 3460,
+  "dichtheid": 3576,
   "inwoner": "Veenendaler",
   "kroos": false,
-  "firmas": {"bloemen":"Vallei Bloemen","opslag":["VEENSE OPSLAG","Altijd ruimte voor een doos extra"],"koel":"Vallei Koel","bouw":"Bouwbedrijf Veenendaal","verhuis":"VAN WIJK NAAR WIJK","bakker":"Bakkerij De Molen","drank":"Sappig & Fris","pakket":"Vallei Express","teken":"0318","net":["ValleiNet","Snel door heel Veenendaal"]}
+  "firmas": {
+    "bloemen": "Vallei Bloemen",
+    "opslag": [
+      "VEENSE OPSLAG",
+      "Altijd ruimte voor een doos extra"
+    ],
+    "koel": "Vallei Koel",
+    "bouw": "Bouwbedrijf Veenendaal",
+    "verhuis": "VAN WIJK NAAR WIJK",
+    "bakker": "Bakkerij De Molen",
+    "drank": "Sappig & Fris",
+    "pakket": "Vallei Express",
+    "teken": "0318",
+    "net": [
+      "ValleiNet",
+      "Snel door heel Veenendaal"
+    ]
+  }
 }

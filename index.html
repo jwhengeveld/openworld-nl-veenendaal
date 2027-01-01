@@ -6,18 +6,18 @@
 <title>Veenendaal</title>
 <style>body{font:17px/1.6 system-ui,sans-serif;max-width:38rem;margin:3rem auto;padding:0 1.2rem;color:#0c2350}a{color:#0b3f9e}code{background:#eef1f6;padding:.1em .35em;border-radius:3px;overflow-wrap:anywhere}</style>
 <h1>Veenendaal</h1>
-<p>Veenendaal op ware grootte (3 × 3 km), met de Oude Kerk, Korenmolen De Vriendschap, De Nieuwe Molen, het Gemeentehuis, De Cultuurfabriek, Theater De Lampegiet, NS-stations Veenendaal Centrum &#38; West (met rijdende Sprinters), 9 buslijnen (U-OV &#38; RRReis), scholen en 368 winkels.</p>
+<p>Hele gemeente Veenendaal (19,72 km², 38 buurten, 70.526 inw.) met de Oude Kerk, twee molens, Gemeentehuis, Cultuurfabriek, Lampegiet, 3 NS-stations (incl. IC/ICE De Klomp), A12, 9 buslijnen, scholen en 411 winkels.</p>
 <p><a id="speel" href="https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl-veenendaal"><img src="knop.svg" width="232" height="44" alt="Speel deze stad"></a></p>
-<p>Dit is een stad voor de <a href="https://github.com/jwhengeveld/openworld-engine">Openworld Engine</a>: versie 1.0.0, 46 MB, van jwhengeveld.</p>
+<p>Dit is een stad voor de <a href="https://github.com/jwhengeveld/openworld-engine">Openworld Engine</a>: versie 1.1.0, 85 MB, van jwhengeveld.</p>
 <p>In een andere versie van het spel vul je bij Instellingen dit adres in: <code id="adres">pack.json</code></p>
 <h2>Hoe dit met de engine werkt</h2>
 <p>Deze repository bevat alleen de stad. Het spel zelf, de Openworld Engine, staat ergens anders en verandert hier niet door.</p>
 <p>In <code>pack.json</code> staat van elk bestand de grootte en een controlegetal (SHA-256). Het spel leest eerst die lijst en haalt daarna alleen op wat het nog niet heeft. Elk bestand wordt nagekeken en dan op het apparaat van de speler bewaard. Er zit geen server tussen: de bestanden komen rechtstreeks van hier.</p>
 <p>Staat er in <code>pack.json</code> een hoger nummer bij <code>versie</code>, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.</p>
-<p><code>engineMin</code> (hier 2.8.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.</p>
+<p><code>engineMin</code> (hier 2.9.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.</p>
 <p>Iedereen kan dit pakket toevoegen door in het spel <code>jwhengeveld/openworld-nl-veenendaal</code> in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in <code>aanbod.json</code> van de engine zet.</p>
 <p>Meer hierover: <a href="https://github.com/jwhengeveld/openworld-engine/blob/main/docs/STADSPAKKET.md">het formaat van een pakket</a> en <a href="https://github.com/jwhengeveld/openworld-engine/blob/main/docs/AANBOD.md">het aanbod</a>.</p>
 <h2>Bronnen</h2>
-<ul><li>BGT, BAG, AHN, 3D Basisvoorziening en luchtfoto: Kadaster, PDOK, Het Waterschapshuis en Beeldmateriaal Nederland (CC BY 4.0 / Publiek Domein)</li><li>Kaartgegevens, winkels, scholen, kerken, molens en openbare gebouwen: © OpenStreetMap-bijdragers (ODbL)</li><li>Verkeersborden: NDW (CC0 1.0)</li><li>Buurtgrenzen en dichtheid: CBS 2024 (CC BY 4.0)</li><li>Dienstregeling treinen en buslijnen: OVapi GTFS / Stichting OpenGeo (NS Sprinter, U-OV, RRReis)</li><li>Monumenten en voorzieningen: Wikidata (CC0)</li></ul>
+<ul><li>BGT, BAG, AHN, 3D Basisvoorziening, Bestuurlijke Gebieden en luchtfoto: Kadaster, PDOK, Het Waterschapshuis en Beeldmateriaal Nederland (CC BY 4.0 / Publiek Domein)</li><li>Kaartgegevens, winkels, scholen, kerken, molens en openbare gebouwen: © OpenStreetMap-bijdragers (ODbL)</li><li>Verkeersborden: NDW (CC0 1.0)</li><li>Snelweg A12: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand (CC0)</li><li>Buurtgrenzen en dichtheid: CBS 2024 (CC BY 4.0)</li><li>Dienstregeling treinen en buslijnen: OVapi GTFS / Stichting OpenGeo (NS Sprinter/IC, U-OV, RRReis)</li><li>Monumenten en kunstwerken: Wikidata (CC0)</li></ul>
 <script>document.getElementById('adres').textContent = new URL('pack.json', location.href).href;</script>
 </html>
