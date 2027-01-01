@@ -24,6 +24,7 @@ code/
   gebouwen/          losse 3D-gebouwen en monumenten (één bestand per gebouw)
   sfeer/             lokale praatjes, grappen en sfeermodules
 spellen/           eigen spellen van deze stad
+modellen/          losse .glb-modellen (GLB 2.0 zonder Draco/Meshopt, max 50 MB/bestand)
 beelden/ teksten/  titelbeeld en vertalingen (nl/en)
 scripts/ docs/     herbouwscripts (`pijplijn.json`, `winkels.txt`) en herkomst; het spel haalt ze niet op
 switch/            `lijst.json` voor het startscherm van de Nintendo Switch
@@ -40,6 +41,7 @@ CONTRIBUTING.md    handleiding voor mensen en pull requests (spelers downloaden 
 | Race, kartbaan, missie, vliegring | `inhoud/spellen.json` |
 | Bus-, tram- of treininfo | `inhoud/ov.json` |
 | Nagebouwd 3D-gebouw | `code/gebouwen/<naam>.js` + `code/stad.js` + `inhoud/gaten.json` (`eigen`) |
+| Eigen `.glb`-model | `modellen/<naam>.glb` + `code/gebouwen/<naam>.js` (`bestand` + `laadGlb`) + `inhoud/gaten.json` |
 | Lokale praatjes / sfeer | `code/sfeer/<naam>.js` + `inhoud/sfeer.json` |
 | Kaart opnieuw bouwen | in `ENGINE`: `python3 tools/maak_stad.py direct veenendaal …` |
 
@@ -76,6 +78,14 @@ Controleer in `proef` zelf of het klopt — ook met eigen code uit bij Instellin
 - Bouw geometrie één keer en schakel met `visible`; maak geen nieuwe meshes/materialen per frame.
 - Teksten staan in `teksten/<taal>.json` en komen via `tekst('sleutel')`.
 - Vang eigen fouten op zodat het spel nooit vastloopt. De stad moet ook zonder eigen code volledig speelbaar blijven.
+
+## 3D-modellen (`.glb`)
+
+- Zet bestanden onder `modellen/` (bijv. `modellen/stadhuis.glb`; toegestaan tot 50 MB per bestand en 600 MB per pakket, praktisch het liefst 0,5–5 MB).
+- Laad ze via `bestand('modellen/<naam>.glb')` en `laadGlb(url)` uit `'openworld'` binnen `haak('bouwLaat', scene => …)`. Ze gaan daarna automatisch mee bij de Switch-opname (`opnemen.mjs`).
+- Exporteer als **GLB 2.0 zonder Draco- of Meshopt-compressie** (de lichte ingebouwde lader heeft bewust geen externe decoder). Ingebedde PNG/JPEG/WebP-textures, PBR-materialen en vertexkleuren werken standaard.
+- Vervang je een bestaand pand? Zet het oude pandvlak dan in `inhoud/gaten.json`, anders steekt het standaard 3D BAG-pand erdoorheen.
+- Een `.glb` is alleen visueel: voeg in `opPlek(x, z, t => …)` eigen `addSeg([x0, z0, x1, z1, onder, boven], t.k)`-botswanden toe.
 
 ## Bronnen & grenzen
 
