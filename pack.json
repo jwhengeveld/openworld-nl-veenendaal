@@ -9,7 +9,7 @@
   "beschrijvingen": {
     "en": "Full municipality of Veenendaal (19.72 km², 38 neighbourhoods, 70,526 residents) with Oude Kerk, two windmills, Town Hall, Cultuurfabriek, Lampegiet, 3 NS stations (incl. IC/ICE De Klomp), A12 motorway, 9 bus lines, schools and 411 shops."
   },
-  "versie": "1.1.0",
+  "versie": "1.1.1",
   "engineMin": "2.9.0",
   "engineMax": "2.9.0",
   "maker": {
@@ -54,7 +54,7 @@
   },
   "extra": {},
   "aantalBestanden": 559,
-  "totaalBytes": 84775077,
+  "totaalBytes": 84775085,
   "bestanden": [
     { "pad": "beelden/titel.jpg", "grootte": 271570, "hash": "56891e4f421786ecdedc6a0a191534449701dc02e33ca50c6db38e0d154e4196" },
     { "pad": "code/gebouwen/molens.js", "grootte": 3583, "hash": "f3ac5062ee5d6fd4b873d9f521d3ca7d159957327144638076f503c878a351b9" },
@@ -604,7 +604,7 @@
     { "pad": "docs/open-vragen.json", "grootte": 589, "hash": "cdcfa0df715e7f098e6f535b5f39e8e50744dd887a78852c0a9d4e6bbdf42e24" },
     { "pad": "grens.json", "grootte": 18114, "hash": "eeabfba5f6e76c8c37b54de4db733779e364391901a2456894fd089fb155a09f" },
     { "pad": "inhoud/ov.json", "grootte": 455, "hash": "0a946d57de9f90a8d9cfc9b373c1657d77cd8c8f7a4a40eb794d816a05fd143d" },
-    { "pad": "inhoud/plekken.json", "grootte": 7730, "hash": "9cde40e989f655d801aa5ff4dce1add54040c84aa4cff8c96cc30b12c027e13f" },
+    { "pad": "inhoud/plekken.json", "grootte": 7738, "hash": "e6db6db7ed571824a820bc4bd325b54cc79b0f87f4b54da443f90d9149fd765a" },
     { "pad": "inhoud/sfeer.json", "grootte": 617, "hash": "bb2a0a195b383f4e83d130007cb3926d73a3c912f3b8a8538646e82ba04c782f" },
     { "pad": "inhoud/spellen.json", "grootte": 15535, "hash": "30cf08b5959bbf46c323513a1314d7de8fbf6f4a145b45f0754918e1d63bbf7a" },
     { "pad": "inhoud/wijken.json", "grootte": 3227, "hash": "0ac72181fdd3c17f8691ead7eb0f25bf56e45f15ad9346c9be27146a547e6eba" },
@@ -612,7 +612,7 @@
     { "pad": "scripts/grens.json", "grootte": 18114, "hash": "eeabfba5f6e76c8c37b54de4db733779e364391901a2456894fd089fb155a09f" },
     { "pad": "scripts/pijplijn.json", "grootte": 1086, "hash": "8503f1200127c79c8a65e088c307a69c2974d581c69fe2d2c7f871432d230a25" },
     { "pad": "scripts/winkels.txt", "grootte": 16548, "hash": "18fd6550e31e26b0dfd59d08f0ea0e2d30f87704702a1cc79ec9cafbeec50675" },
-    { "pad": "stad.json", "grootte": 688, "hash": "1150439bef0ac458126f2efe2ea5b5443795a749414c7e80457aa40af6810616" },
+    { "pad": "stad.json", "grootte": 688, "hash": "2aa7477433e397b73e44768de13238464d317d5a4a024faa5c714a7737a47a97" },
     { "pad": "teksten/en.json", "grootte": 278, "hash": "3198c38b506a1a92fa09df09270ea57ec952bb42225961716646dfe6e3b2ff15" },
     { "pad": "teksten/nl.json", "grootte": 271, "hash": "5ba58b7d7bb7360ff2988ace57e4193db5f8333b55130e4a9f1ec96096991da7" }
   ]

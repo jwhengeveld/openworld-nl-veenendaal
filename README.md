@@ -5,7 +5,7 @@ Hele gemeente Veenendaal (19,72 km², 38 buurten, 70.526 inw.) met de Oude Kerk,
 
 [![Speel deze stad](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl-veenendaal)
 
-Versie 1.1.0, 85 MB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.1.1, 85 MB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -57,7 +57,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 Full municipality of Veenendaal (19.72 km², 38 neighbourhoods, 70,526 residents) with Oude Kerk, two windmills, Town Hall, Cultuurfabriek, Lampegiet, 3 NS stations (incl. IC/ICE De Klomp), A12 motorway, 9 bus lines, schools and 411 shops.
 
-Version 1.1.0, 85 MB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.1.1, 85 MB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
